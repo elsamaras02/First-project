@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make A Wish</title>
+    <style>
+        
+        @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+    
+
+         body {
+                background-image: url('https://www.makeawish-eshop.gr/image/cache/wp/gp/bg-stars-home-slider-1600x900.webp');
+                background-position: center top;
+                background-attachment: fixed;
+                background-repeat: no-repeat;
+                background-size: cover;
+                font-family: 'Ubuntu';
+            }
+                  
+        .top{
+            background-color:rgb(255, 255, 255);
+            display: inline-flex;
+            position: relative;
+            left:0%;
+            width: 100%;
+            justify-content: space-between
+        }
+        
+        .topleft{
+            width:40%;
+            display: inline-flex;
+            position: relative;
+        }
+
+        .imgphone{
+            width:8%;
+            margin-right: 2%;
+        }
+
+        
+        .phone{
+            color: rgb(15, 97, 204);
+            display: inline-flex;
+            line-break: loose;
+            align-items: center;
+            justify-content: flex-start;
+            width:50%;
+        }
+
+        .email{
+            color: rgb(15, 97, 204);
+            display: inline-flex;
+             align-items: center;
+            justify-content: flex-start;
+            padding:2%;
+        }
+        
+        .material-symbols-outlined {
+        font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+        }
+
+
+        .topright{
+            display: inline-flex;
+            justify-content: flex-end;
+            align-items: center;
+        }
+
+        
+        .bluetop{
+            background-color: rgb(4, 85, 190);
+            width:100%;
+            display:inline-flex;
+            justify-content: space-between;
+        }
+
+        .bluetopleft{
+             width: 100%;
+             display: contents;
+        }
+
+        .products{
+            font-size: 18px;
+            color:white;
+            text-align:center;
+            padding: 1%;    
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        .chris{
+            color:white;
+            font-size: 18px;
+            text-align:center;
+            padding: 1%;
+            font-weight: bold;
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+        }
+
+        img{
+           position: relative;
+           display:flexbox;
+           width: 50%;
+        }
+
+        .logo{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+            padding: 1% 0% 1% 0%;
+            justify-content: space-around;
+        }
+
+        .butt{
+            background-color: rgba(255, 88, 93, 1);
+            color:white;
+            font-weight: bolder;
+            height:65%;
+            width:30%;
+            border-radius: 8px;
+        }
+
+        .maincarbtn{
+            position: absolute;
+            height: 9%;
+            width: 15%;
+            left: 50%;
+            top: 80%;
+            font:bold;
+            color: white;
+            background-color: rgba(255, 88, 93, 1);
+            border-color: rgba(255, 88, 93, 1);
+        }
+
+        .maincarphoto{
+            width:100%;
+        }
+
+        .pressbox{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+            justify-content: space-around;
+            width: 30%;
+        }
+
+
+        .piece{
+            
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            justify-content: space-evenly;
+            column-gap: 1%;
+            background-color: rgb(4, 85, 190);
+             padding: 2%;
+             flex-wrap: wrap;
+        }
+
+        .wrapper-photo {
+            flex: 0 0 24%;
+        }
+
+        .piecephoto{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            padding: 2% 0.5% 2% 2%;
+            width: 100%;
+            background-color: rgb(4, 85, 190);
+        }
+
+        .btnposition{
+            position: absolute;
+            display: inline-flex;
+            align-content: center;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .imgfirstphoto{
+            width: 100%;
+            align-items: center;
+        }
+
+        .btn{
+            position: absolute;
+            top: 50%;
+            left:50%;
+            font-weight:bold;
+            color: white;
+            background-color: rgb(4, 85, 190);     
+            padding:2%;
+        }
+
+        .secondphoto{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            padding: 2% 0.5% 2% 0.5%;
+            width: 100%;
+            background-color: rgb(4, 85, 190)
+        }
+
+        .imgsecondphoto{
+            width: 100%;
+            align-items: center;
+        }
+
+        .btn2{
+            position: absolute;
+            top: 50%;
+            left:50%;
+            font-weight:bold;
+            color: white;
+            background-color: rgb(4, 85, 190); 
+            padding:2%;
+        }
+
+        .thirdphoto{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            padding: 2% 0.5% 2% 0.5%;
+            width: 100%;
+            background-color: rgb(4, 85, 190)
+        }
+
+        .imgthirdphoto{
+            width: 100%;
+            align-items: center;
+        }
+
+        .btn3{
+            position: absolute;
+            top: 50%;
+            left:50%;
+            font-weight:bold;
+            color: white;
+            background-color: rgb(4, 85, 190); 
+            padding:2%;
+        }
+
+        .forthphoto{
+            position:relative;
+            display: inline-flex;
+            flex-direction: row;
+            padding: 2% 2% 2% 0.5%;
+            width: 100%;
+            background-color: rgb(4, 85, 190)
+        }
+
+        .imgforthphoto{
+            width: 100%;
+            align-items: center;
+        }
+
+        .btn4{
+           position: absolute;
+            top: 50%;
+            left:50%;
+            font-weight:bold;
+            color: white;
+            background-color: rgb(4, 85, 190); 
+            padding:2%;
+        }
+
+        .newprod{
+            font: bold;
+            font-size: 35px;
+            color: rgb(0, 0, 0);
+            margin-bottom: 2%;
+        }
+        
+        .bar{
+            width: 20%;
+            display: inline-flex;
+            border-bottom: 2px solid rgba(255, 88, 93, 1);
+            padding-bottom: 2%;
+    }
+
+        .newprodtext{
+            line-height: 25px;
+            margin-top: 5%;
+        }
+
+        .seemore{
+            color: white;
+            background-color: rgba(255, 88, 93, 1);
+            border-color: rgba(255, 88, 93, 1);
+            align-items: center;
+            padding:3%;
+            margin-top: 5%;
+        }
+
+        .moreprod{
+            width:100%
+        }
+
+        .bluerow{
+            padding: 2%;
+            display: inline-flex;
+            flex-direction: row;
+            justify-content: space-around;
+            width: 100%;
+        }
+
+        .supporters{
+            display: inline-flex;
+            flex-direction: row;
+            justify-content: space-around;
+            width: 80%;
+            padding: 0.3%;
+            background-color: rgb(4, 85, 190);
+            color:white;
+            font-weight: bolder;
+            font-size: 25px;
+        }
+
+        .supp {
+            width:80%;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: center;
+        }
+
+        .supprow{
+            margin-bottom:2%;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .supp1 {
+            width: 80%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .supp2 {
+            width: 80%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .supp3 {
+            width: 80%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .supp4 {
+            width: 80%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .supp5 {
+            width: 80%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: space-evenly;
+        }
+
+        .mid{
+            padding-top: 3%;
+            padding-bottom: 3%;
+            padding-left:10%;
+            padding-right:10%;
+            display:inline-flex;
+            align-items: center;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .left{
+            width:25%;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            text-align: center;            
+        }
+        
+        .right{
+            width: 80%;
+            display: inline-flex;
+            align-items: flex-start;
+            flex-direction: row;
+        }
+
+        .prod1{
+            font-weight: bold;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            text-align: center;            
+        }
+
+        .prod2{
+            font-weight: bold;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            text-align: center;            
+        }
+
+        .prod3{
+            font-weight: bold;
+            display:flex;
+            flex-direction:column;
+            align-items: center;
+            text-align: center;            
+        }
+
+        .price{
+            margin:5%;
+            font-weight: lighter;
+            border-top: 1px solid rgb(86, 86, 114);
+            padding: 1%;
+            align-items: baseline;
+        }
+
+        .btnshop{
+            color: white;
+            background-color: rgb(4, 85, 190);
+            padding: 1%;
+            height: 30px;
+            width: 80px;
+            border-radius: 15px;
+            border-color: rgb(4, 85, 190);
+        }
+        
+        .newlabel {
+            color: white;
+            background-color: rgb(36, 109, 204);
+            font-size: 10px;
+            font-weight: lighter;
+            text-align: right;
+        }
+        
+        .foot{
+            width: 100%;
+            border-color: rgb(4, 85, 190);
+            color: white;
+            background-image: url('https://www.makeawish-eshop.gr/image/cache/wp/gp/bg-blue-footer-stars-new-1170x500.webp');
+            background-position: center top;
+            background-attachment: fixed;
+            background-repeat: repeat-y;
+            background-size:contain;
+        }
+
+        .details{
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            align-items: stretch;
+            justify-content:center;
+             justify-content: space-evenly;
+        }
+
+        h3{
+            font-size: 18px;
+        }
+
+        .bank{
+            padding-right:1%;
+            width: 18%;
+        }
+
+        .bankinfo{
+            font-size: 10px;
+        }
+
+        span{
+            text-decoration: underline;
+        }
+
+        .info{
+            font-size: 14px;
+            padding-left: 1%;
+            line-height: 1.4;
+        }
+
+        .athens{
+            width:15%;
+            padding-left: 5%;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        .thess{
+            width:15%;
+            font-size: 14px;
+            padding-left:2%;
+            line-height: 1.4;
+        }
+
+        .map{
+            padding-top: 2%;
+            display: flex;
+            flex-direction: column;
+            align-items: stretch;
+            justify-content: end;
+        }
+
+        .text{
+            padding-top:0.5%;
+            padding-bottom: 0.5%
+        }
+
+        .footer{
+            margin-top:4%;
+            padding:3%;            
+            width:100%;
+            background-color: rgb(147 181 227 / 22%);;
+            display: inline-flex;
+            flex-direction: row;
+            align-items: baseline;
+            justify-content: space-between;
+        }
+
+        .cards{
+            justify-content: flex-end;
+            display: inline-flex;
+            flex-direction: row;
+            align-items:center;
+        }
+        .card{
+            width:100%;
+            align-self:flex-start
+        }
+
+        
+
+    </style>
+
+</head>
+
+<body>
+    <div class="top">
+        <div class="topleft">
+            <div class="phone">
+                <img class="imgphone" src="https://dummyimage.com/5x5/2862eb/fff.png&text=mail" width="25" height="25" alt="">+30 210 9637660, ΕΣΩΤ. 105
+            </div>
+            <div class="email">
+                <div class="material-symbols-outlined"> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#1f1f1f"><path d="M160-160q-33 0-56.5-23.5T80-240v-480q0-33 23.5-56.5T160-800h640q33 0 56.5 23.5T880-720v480q0 33-23.5 56.5T800-160H160Zm320-280L160-640v400h640v-400L480-440Zm0-80 320-200H160l320 200ZM160-640v-80 480-400Z"/></svg> </div>
+                <div>
+                    eshop@makeawish.gr
+                </div>
+            </div>    
+        </div>
+
+        <div class="topright">
+            <div class="icons">
+                <img class="imgicon" src="c:\wamp64\www\makeawish\tiktok-icon.webp"  alt="">
+            </div>
+            <div class="icons">
+                <img class="imgicon" src="c:\wamp64\www\makeawish\tiktok-icon.webp"  alt="">
+            </div>
+            <div class="icons">
+                <img class="imgicon" src="c:\wamp64\www\makeawish\tiktok-icon.webp"  alt="">
+            </div>
+            <div class="icons">
+                <img class="imgicon" src="c:\wamp64\www\makeawish\tiktok-icon.webp"  alt="">
+            </div>
+        </div>
+    </div>
+
+    <div class="bluetop">
+        <div class="bluetopleft">
+            <div class="products">
+                Προϊόντα
+            </div>
+            <div class="chris">
+                Chris, η πρώτη ευχή
+            </div>
+        </div>
+        <div class="logo">
+            <img src="c:\wamp64\www\makeawish\make-a-wish-eshop-500-500x145.webp" height="" width="" lt="">
+        </div>
+        <div class="pressbox">
+            <button class="butt">Κάντε μια δωρεά</button>
+        </div>
+    </div>
+    <div class="maincar">
+        <img class="maincarphoto" src="https://image-placeholder.com/images/actual-size/1920x1200.png"  alt="">
+        <button class="maincarbtn"> ΔΕΙΤΕ ΠΕΡΙΣΣΟΤΕΡΑ </button>
+    </div>
+
+
+    <div class="piece">
+        <div class="wrapper-photo">
+            <img class="piecephoto" src="c:\wamp64\www\makeawish\Image 1- 4piece.webp"  alt="">
+            <div class="btnposition">
+                <button class="btn">ΣΕΙΡΑ CHRIS</button>
+            </div>
+        </div>
+        <div class="wrapper-photo">
+            <img class="piecephoto" src="c:\wamp64\www\makeawish\Image 2- 4piece.webp" alt="">
+            <div class="btnposition">
+                <button class="btn">ΔΩΡΑ</button>
+            </div>
+        </div>
+        <div class="wrapper-photo">
+            <img class="piecephoto" src="c:\wamp64\www\makeawish\Image 3- 4piece.webp" alt="">
+            <div class="btnposition">
+                <button class="btn">ΣΧΟΛΙΚΑ</button>
+            </div>
+        </div>
+        <div class="wrapper-photo">
+            <img class="piecephoto" src="c:\wamp64\www\makeawish\Image 4- 4piece.webp" alt="">
+            <div class="btnposition">
+            <button class="btn">ΑΞΕΣΟΥΑΡ</button>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="mid">
+        <div class="left">
+            <div>
+                <h2 class="newprod">
+                    Νέα Προϊόντα
+                </h2>
+                <div class="bar">
+
+                </div>
+            </div>
+            <div class="newprodtext">
+                Δείτε τα προϊόντα του e-shop μας και κάντε ένα δώρο για καλό σκοπό! Σχολικά και λευκά είδη, εποχικά και είδη σπιτιού, είδη δώρων και γραφείου, όλα θα τα βρείτε!
+            </div>
+            <div class="moreprod">
+                <button class="seemore">ΔΕΙΤΕ ΠΕΡΙΣΣΟΤΕΡΑ → </button>
+                
+            </div>
+        </div>
+        <div class="right">
+            <div>
+                <div class="prod1">
+                    <div class="newlabel">
+                        Νέο
+                    </div>
+                    <img src="c:\wamp64\www\makeawish\prod1.webp" alt="">
+                   <div class="prodimg">
+                    Δερμάτινη Θήκη Καρτών με Αστέρι
+                    </div>
+                    <div class="price">
+                        15,00 €
+                    </div>
+                    <button class="btnshop">Καλάθι</button>
+                </div>
+            </div>
+            <div>
+                <div class="prod2">
+                    <div class="newlabel">
+                        Νέο
+                    </div>
+                    <img src="c:\wamp64\www\makeawish\prod2.webp" alt="">
+                    <div class="prodimg">
+                    Φουσκωτό Στέμμα Legami "The Party King & Queen"
+                    </div>
+                    <div class="price">
+                        5,00 €
+                    </div>
+                    <button class="btnshop">Καλάθι</button>
+                </div>
+            </div>
+            <div>
+                <div class="prod3">
+                    <div class="newlabel">
+                        Νέο
+                    </div>
+                    <img src="c:\wamp64\www\makeawish\prod3.webp" alt="">
+                    <div class="prodimg">
+                        Μίνι Μανταλάκια Μαυροπίνακας
+                    </div>
+                    <div class="price">
+                        2,00 €
+                    </div>
+                    <button class="btnshop">Καλάθι</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="bluerow">
+        <div class="supporters">
+            ΥΠΟΣΤΗΡΙΚΤΕΣ ΤΟΥ ESHOP
+        </div>
+    </div>
+
+    <div class="supprow">
+        <div class="supp">
+            <div class="supp1">
+                <img src="c:\wamp64\www\makeawish\supporters1.webp" alt="">
+            </div>
+            <div class="supp2">
+                <img src="c:\wamp64\www\makeawish\supporters2.webp" alt="">
+            </div>
+            <div class="supp3">
+                <img src="c:\wamp64\www\makeawish\supporters3.webp" alt="">
+            </div>
+            <div class="supp4">
+                <img src="c:\wamp64\www\makeawish\supporters4.webp" alt="">
+            </div>
+            <div class="supp5">
+                <img src="c:\wamp64\www\makeawish\supporters5.webp" alt="">
+            </div>
+        </div>
+    </div>
+
+
+<footer class="foot">
+    <div class="details">
+        <div class="bank">
+            <div class="text">
+               <h3>
+                    Ενημερώνομαι
+               </h3> 
+               <input type="text">
+            </div>
+            <div class="text">
+                <button> Εγγραφή </button>
+            </div>
+            <div>
+                <input type="checkbox">  Έχω διαβάσει και αποδέχομαι τους Πολιτική Απορρήτου
+            </div>
+            <div class="text" style="font-weight: bold; font-size: 15px;">
+                Κάντε μια δωρεά σήμερα! 
+            </div>
+            <div class="bankinfo"> 
+                <div class="text"><span>Τράπεζα Πειραιώς</span>: GR6001720210005021032403315</div>
+                <div class="text"><span>Εθνική Τράπεζα</span>: GR3001107150000071547013137</div>
+                <div class="text" style="font-style: italic;">(Αναγράφοντας στην αιτιολογία ΟΠΩΣΔΗΠΟΤΕ ονοματεπώνυμο και τηλέφωνο ή ένα email επικοινωνίας ΜΟΝΟ προς χρήση αποστολής της απόδειξής σας)</div>
+            </div>
+        </div>
+        <div class="info">
+            <div class="text">
+                <h3>
+                    Πληροφορίες
+                </h3>
+            </div>
+            <div class="text">
+                Έτσι ξεκίνησαν όλα...
+            </div>
+            <div class="text">
+                Τρόποι Πληρωμής
+            </div>
+            <div class="text">
+                Αποστολές και Πληρωμές
+            </div>
+            <div class="text">
+                Πολιτική Απορρήτου
+            </div>
+            <div class="text">
+                Όροι Χρήσης
+            </div>
+        </div>
+        <div class="athens">
+            <div class="text">
+                <h3>
+                Κεντρικό Γραφείο Αθήνας
+                </h3>
+            </div>
+            <div class="text">
+                Εθνικής Αντιστάσεως 47, Δάφνη, 17237
+            </div>
+            <div class="text">
+                (πλησίον Μετρό Δάφνης)
+            </div>
+            <div class="text">
+                +30 210 963 7660
+            </div>
+            <div class="text">
+                +30 210 963 7774
+            </div>
+            <div class="text">
+                info@makeawish.gr
+            </div>
+            <div>
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d60236.27061948466!2d23.739422!3d37.949543!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14a1bda027710429%3A0x800938de8593e560!2zzpXOuC4gzpHOvc-EzrnPg8-EzqzPg861z4nPgiA0NywgzpTOrM-Gzr3OtyDOkc-Ez4TOuc66zq7PgiAxNzIgMzc!5e1!3m2!1sel!2sgr!4v1770568995017!5m2!1sel!2sgr" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+        <div class="thess">
+            <div class="text">
+                <h3>
+                    Γραφείο Θεσσαλονίκης
+                </h3>
+            </div>
+            <div class="text">
+                Αρτέμιδος 23-25, Θεσσαλονίκη, 54644
+            </div>
+            <div class="text">
+                Θεσσαλονίκη, 54644
+            </div>
+            <div class="text">
+                +30 2310 523978
+            </div>
+            <div class="text">
+                +30 2310 523979
+            </div>
+            <div class="text">
+                thess@makeawish.gr
+            </div>
+            <div>
+            <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d57993.97148652152!2d22.961047!3d40.606392!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14a838dbecc804bb%3A0xe9d680c264d87772!2zzpHPgc-Ezq3OvM65zrTOv8-CIDIzLCDOmM61z4PPg86xzrvOv869zq_Ous63IDU0NiA0NA!5e1!3m2!1sel!2sgr!4v1770569045407!5m2!1sel!2sgr" width="300" height="150" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="copyright">
+            Copyright © 2017-21, Make-A-Wish® Κάνε-Μια-Ευχή Ελλάδας - Αστική Μη Κερδοσκοπική Εταιρεία
+        </div>
+        
+        <div class="cards">
+            <div class="card">
+                <img src="c:\wamp64\www\makeawish\mastercard.gif"   alt="">
+            </div>
+            <div  class="card">
+                <img src="c:\wamp64\www\makeawish\Verified Visa.webp" alt="">
+            </div>
+            <div class="card">
+                <img src="c:\wamp64\www\makeawish\Visa.webp" alt="">
+            </div>
+            <div class="card">
+                <img src="c:\wamp64\www\makeawish\Master1.webp" alt="">
+            </div>
+            <div class="card">
+                <img src="c:\wamp64\www\makeawish\Mastr2.webp" alt="">
+            </div>
+        </div>
+
+    </div>
+</footer>
+</body>
+</html>
